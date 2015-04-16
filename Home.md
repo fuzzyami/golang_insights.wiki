@@ -20,3 +20,9 @@ for index,element := range someSlice {
 //remove the i-th element from slice 'cl'
 cl[i], cl[l-1], cl = cl[l-1], nil, cl[:l-1]
 ```
+
+# validating values using govalidator
+https://github.com/asaskevich/govalidator
+```
+ if !valid.IsNumeric(rID) {
+```
